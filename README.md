@@ -48,6 +48,6 @@ Build the static site locally with `npm run generate`. Nuxt writes the deployabl
 
 In the repository's **Settings → Pages**, choose **GitHub Actions** as the build and deployment source. The workflow builds on pushes to `main` and manual dispatches from the Actions tab.
 
-GitHub Actions derives the project site base URL from the repository name. For an account site or custom domain, change `NUXT_APP_BASE_URL` to `/` in the workflow. Add a `CNAME` file in `public/` and configure the custom domain in repository Pages settings when using a custom domain.
+The workflow defaults to `/`, which is correct for the custom domain. Configure `random-it.ninja` in the repository's **Settings → Pages → Custom domain** field. If you later deploy at `username.github.io/repository-name/`, add a repository Actions variable named `SITE_BASE_URL` with the value `/repository-name/`.
 
 GitHub Pages serves a static site publicly. Review articles and assets for secrets, private information, or details you are not ready to publish before merging.

@@ -29,7 +29,7 @@ jobs:
       - name: Generate static site
         run: npm run generate
         env:
-          NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
+          NUXT_APP_BASE_URL: ${{ vars.SITE_BASE_URL || '/' }}
           NUXT_PUBLIC_SITE_NAME: ${{ vars.SITE_NAME }}
           NUXT_PUBLIC_SITE_TAGLINE: ${{ vars.SITE_TAGLINE }}
           NUXT_PUBLIC_SITE_DESCRIPTION: ${{ vars.SITE_DESCRIPTION }}

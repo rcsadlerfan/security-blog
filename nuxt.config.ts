@@ -13,8 +13,8 @@ export default defineNuxtConfig({
   },
   app: {
     // GitHub Pages project sites live under /<repository-name>/.
-    // Set NUXT_APP_BASE_URL=/ for a user site or custom domain.
-    baseURL: process.env.NUXT_APP_BASE_URL || '/sec-blog/',
+    // Set NUXT_APP_BASE_URL to that subpath for project sites. Custom domains use '/'.
+    baseURL: process.env.NUXT_APP_BASE_URL || '/',
     head: { titleTemplate: '%s' }
   },
   nitro: { prerender: { crawlLinks: true, routes: ['/'] } },
