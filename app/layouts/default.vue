@@ -10,9 +10,12 @@ const config = useRuntimeConfig()
           <img v-if="config.public.siteLogo" :src="config.public.siteLogo" :alt="`${config.public.siteName} logo`" class="h-8 w-auto object-contain">
           {{ config.public.siteName }}
         </UButton>
-        <nav v-if="config.public.sourceUrl" aria-label="Main navigation" class="flex items-center gap-2">
-          <UButton :to="config.public.sourceUrl" target="_blank" rel="noreferrer" color="neutral" variant="ghost">
+        <nav v-if="config.public.sourceUrl || config.public.navLinks.length" aria-label="Main navigation" class="ml-auto flex items-center gap-1">
+          <UButton v-if="config.public.sourceUrl" :to="config.public.sourceUrl" target="_blank" rel="noreferrer" color="neutral" variant="ghost" size="sm">
             Source <span aria-hidden="true">↗</span>
+          </UButton>
+          <UButton v-for="link in config.public.navLinks" :key="`${link.label}-${link.to}`" :to="link.to" color="neutral" variant="ghost" size="sm">
+            {{ link.label }}
           </UButton>
         </nav>
       </UContainer>

@@ -40,7 +40,7 @@ npm install
 npm run dev
 ```
 
-Copy `.env.example` to `.env` and edit the public site values to change the name, tagline, description, optional logo, and source link. These values are baked into the static output during generation. In GitHub, configure matching repository **Actions variables** (`SITE_NAME`, `SITE_TAGLINE`, `SITE_DESCRIPTION`, `SITE_LOGO`, `SOURCE_URL`) to brand the published site.
+Copy `.env.example` to `.env` and edit the public site values to change the name, tagline, description, optional logo, source link, and navbar project links. `NUXT_PUBLIC_NAV_LINKS` is a JSON array of `{ "label": "Project", "to": "https://example.com" }` entries. These values are baked into the static output during generation. In GitHub, configure matching repository **Actions variables** (`SITE_NAME`, `SITE_TAGLINE`, `SITE_DESCRIPTION`, `SITE_LOGO`, `SOURCE_URL`, `NAV_LINKS`) to brand and configure the published site; set `NAV_LINKS` to the JSON array without surrounding shell quotes.
 
 Build the static site locally with `npm run generate`. Nuxt writes the deployable files to `.output/public`.
 

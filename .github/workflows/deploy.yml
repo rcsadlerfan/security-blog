@@ -35,6 +35,7 @@ jobs:
           NUXT_PUBLIC_SITE_DESCRIPTION: ${{ vars.SITE_DESCRIPTION }}
           NUXT_PUBLIC_SITE_LOGO: ${{ vars.SITE_LOGO }}
           NUXT_PUBLIC_SOURCE_URL: ${{ vars.SOURCE_URL }}
+          NUXT_PUBLIC_NAV_LINKS: ${{ vars.NAV_LINKS }}
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
