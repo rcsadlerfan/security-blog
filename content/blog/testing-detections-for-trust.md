@@ -17,7 +17,7 @@ links:
       to: https://www.atomicredteam.io/
     - label: Apache CALDERA
       to: https://github.com/apache/caldera
-pinned: true
+pinned: false
 draft: false
 ---
 Detection engineering has become an increasingly important part of modern security operations. Organizations invest in SIEM platforms, endpoint detection and response (EDR), threat intelligence (TIP), detection content, and dedicated engineering teams to identify malicious activity across their environments. As these capabilities mature, organizations often begin measuring their detection posture through the number of deployed detections, mapped [MITRE ATT&CK](https://attack.mitre.org/) techniques, and the breadth of their monitoring coverage.
